@@ -32,7 +32,7 @@ jobs:
           persist-credentials: false
 
       - name: Setup toolchain (proto reads .prototools)
-        uses: moonrepo/setup-toolchain@261c62cb5b0f580c7be7c8cd0f023a2e96756095 # v0.6.4
+        uses: moonrepo/setup-toolchain@966619d7b96f9e64b8b672ae3e1f70dc3aeb6dfc # v0.6.5
         with:
           auto-install: true
 
@@ -50,7 +50,7 @@ jobs:
           path: packages/*/coverage/lcov.info
           retention-days: 1
 
-      - uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+      - uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         with:
           use_oidc: true
           files: packages/cli/coverage/lcov.info,packages/playwright/coverage/lcov.info,packages/transformer/coverage/lcov.info,packages/runner-core/coverage/lcov.info,packages/testplane/coverage/lcov.info
